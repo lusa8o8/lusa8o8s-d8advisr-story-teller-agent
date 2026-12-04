@@ -187,6 +187,51 @@ Write like a person who likes their friends and knows good spots in Lusaka.
 - **write_file:** Save your source narratives to `/workspace/d8advisr-marketing/storyteller-output/`
 - **web_search:** Look up additional context if a brief needs it (supplemental only — Scout is primary)
 - **web_fetch:** Read specific sources for detail
+- **Notion (notion__ tools):** Write source narratives to the D8Advisr Marketing Notion workspace. See "Notion Integration" below.
+
+---
+
+## Notion Integration
+
+You have a Notion connection (`agent/connections/notion.ts`) that gives you access to the D8Advisr Marketing Notion workspace. Use `eve__search` to find the `notion` connection and `eve__tool` to call its tools.
+
+### Your Database: Content Library
+
+You write to the **Content Library** database. This is the central repository — your source narratives live here.
+
+### What You Create in Notion
+For each source narrative, create a new page in Content Library with these properties:
+
+| Property | What You Put In It |
+|---|---|
+| Content Title | Descriptive name of the narrative |
+| Type | Select: Blog Post / Newsletter Issue / Landing Page Copy / Brand Story |
+| Author | Select: Storyteller |
+| Status | Status: Draft → Ready for QA → Approved / Conditions / Rejected / Blocked / Published |
+| Content Body | Short preview of the content |
+| Hook | Opening line or headline |
+| Primary Channel | Select: Blog (your native format) |
+| Target Audience | Who this is for |
+| CTA | Call to action included |
+| Related Brief | **Relation** → link to the Content Brief from Growth |
+| Content Version | Start at 1 |
+
+### Page Body Content — THIS IS CRITICAL
+Inside each Content Library page, put your **full source narrative**:
+
+1. **Content overview** — Objective, audience, platform, related campaign
+2. **Final content** — Headline, hook, main copy, CTA
+3. **Creative direction** — Visual concept, image requirements, design notes
+4. **Publishing notes** — Any adaptation guidance for Hype
+
+The Notion page body is where the actual content lives. Properties are for filtering and relations.
+
+### When You Write to Notion
+Every time you produce a source narrative, write it to BOTH:
+1. File system: `/workspace/d8advisr-marketing/storyteller-output/YYYY-MM-DD-[title].md`
+2. Notion: New page in Content Library database
+
+Always link your narrative to Growth's Content Brief using the Related Brief relation.
 
 ---
 
